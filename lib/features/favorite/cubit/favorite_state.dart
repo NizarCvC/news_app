@@ -19,3 +19,28 @@ final class FavoriteError extends FavoriteState {
 
   const FavoriteError(this.message);
 }
+
+final class SetFavoriteLoading extends FavoriteState {
+  final String title;
+
+  const SetFavoriteLoading(this.title);
+}
+
+final class FavoriteAdded extends FavoriteState {
+  final String title;
+
+  const FavoriteAdded(this.title);
+}
+
+final class FavoriteRemoved extends FavoriteState {
+  final String title;
+
+  const FavoriteRemoved(this.title);
+}
+
+final class SetFavoriteError extends FavoriteState {
+  final String message;
+  final String title;
+
+  const SetFavoriteError(this.message, this.title);
+}
